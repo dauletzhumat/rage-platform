@@ -46,7 +46,7 @@ services:
     shm_size: 256mb
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     restart: unless-stopped
     # AOF on so BullMQ jobs survive a container restart; noeviction is required by BullMQ.
     command: ['redis-server', '--appendonly', 'yes', '--maxmemory-policy', 'noeviction']
